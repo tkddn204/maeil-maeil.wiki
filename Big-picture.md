@@ -2,9 +2,11 @@
 
 ## 큰 그림 (AWS 포함)
 
+[(개인적 사용)draw.io 링크](https://drive.google.com/file/d/1I-7CIgkfRaVhlggqusEJke_ZSSspV3UO/view?usp=sharing)
+
 언제든지 달라질 수 있음.
 
-![image](https://github.com/tkddn204/maeil-maeil/assets/6284140/7dc08001-db1d-4b28-ad3d-45146ce8be60)
+![image](https://github.com/tkddn204/maeil-maeil/assets/6284140/18403ed7-0984-4870-b3fd-d3175a6a9b1a)
 
 - 서버 하나하나씩 천천히 진행해보자
 
